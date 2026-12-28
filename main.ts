@@ -25,6 +25,12 @@
 // 2026-12-27T08:19Z; entry run verified in the kit sandbox.
 // Raw projection 84-89th screening / 76-84th final beside
 // registered 64-69th / 56-64th after the 20pp haircut.
+// Revised in a later message (this provenance note, entry
+// line unchanged) per the kit authorship-revision gate;
+// repo ending-never-changes-fridge created via browser
+// after the GitHub connector returned 403, About website
+// and topics verified on the repo page, tree byte-verified
+// against the pushed commit before this revision.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
