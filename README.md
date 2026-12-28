@@ -11,7 +11,7 @@ pairwise judging.
 ## Output
 
 ```text
-You open me at 2 a.m., stare past the leftovers like a menu, then order fries — the ending never changes, and neither do you.
+You unplugged me to charge your phone in the outage and told my ice cream to hang in there — I'm the appliance, you're the emergency.
 ```
 
 125 characters, one line. The 2 a.m. menu-stare, the fries
